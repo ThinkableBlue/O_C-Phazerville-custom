@@ -144,7 +144,7 @@ private:
 
 AppletRegistry reg{
     // universal test applet :)
-    DeclareApplet<Ponglet>{99, 0x00},
+    //DeclareApplet<Ponglet>{99, 0x00},
 
   /* Well, we can't have it all.
    * So pick a bundle or two.
