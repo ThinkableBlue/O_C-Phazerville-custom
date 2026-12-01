@@ -258,10 +258,10 @@ AppletRegistry reg{
     DeclareApplet<Relabi>{89, 0x01},
     //DeclareApplet<RndWalk>{69, 0x01},
     DeclareApplet<Stairs>{61, 0x01},
-    //DeclareApplet<VectorEG>{52, 0x01},
-    //DeclareApplet<VectorLFO>{49, 0x01},
+    DeclareApplet<VectorEG>{52, 0x01},
+    DeclareApplet<VectorLFO>{49, 0x01},
     //DeclareApplet<VectorMod>{53, 0x01}, // awkward middle child
-    //DeclareApplet<VectorMorph>{54, 0x01},
+    DeclareApplet<VectorMorph>{54, 0x01},
 #endif
 #ifdef APPLETS_LOGIC_UTILITY
     DeclareApplet<AttenuateOffset>{56, 0x10},
