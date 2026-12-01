@@ -213,7 +213,7 @@ AppletRegistry reg{
     DeclareApplet<DrumMap>{57, 0x02},
     //DeclareApplet<EuclidO>{96, 0x00},
     DeclareApplet<EuclidX>{15, 0x02},
-    //DeclareApplet<EnigmaJr>{45, 0x02},
+    DeclareApplet<EnigmaJr>{45, 0x02},
     DeclareApplet<MarkoV>{98, 0x00},
     DeclareApplet<MarkovPerc>{97, 0x00},
     //DeclareApplet<MiniArp>{92, 0x00},
