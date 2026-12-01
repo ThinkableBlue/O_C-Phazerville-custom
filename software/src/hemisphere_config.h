@@ -238,7 +238,7 @@ AppletRegistry reg{
 #endif
 #ifdef APPLETS_QUANTIZERS
     //DeclareApplet<Chordinator>{64, 0x08},
-    //DeclareApplet<Calibr8>{88, 0x10},
+    DeclareApplet<Calibr8>{88, 0x10},
     DeclareApplet<DualQuant>{9, 0x08},
     //DeclareApplet<DuoTET>{63, 0x08},
     //DeclareApplet<OffsetQuant>{90, 0x08},
